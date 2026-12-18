@@ -1,0 +1,59 @@
+{
+  "features": [
+    "Type",
+    "Age",
+    "log_age",
+    "age_ge_4m",
+    "Breed1",
+    "Breed2",
+    "is_mixed_breed",
+    "Gender",
+    "Color1",
+    "Color2",
+    "Color3",
+    "MaturitySize",
+    "FurLength",
+    "is_vaccinated_yes",
+    "is_vaccinated_unknown",
+    "is_dewormed_yes",
+    "is_dewormed_unknown",
+    "is_sterilized_yes",
+    "is_sterilized_unknown",
+    "Health",
+    "is_healthy",
+    "Quantity",
+    "is_group",
+    "Fee",
+    "is_free",
+    "log_fee",
+    "State",
+    "PhotoAmt",
+    "has_no_photo",
+    "VideoAmt",
+    "has_name",
+    "name_len",
+    "desc_len",
+    "desc_words",
+    "desc_exclam",
+    "rescuer_pet_count",
+    "log_rescuer_pets"
+  ],
+  "platt_invisible": {
+    "a": 0.919137264557876,
+    "b": -0.03609447451550035
+  },
+  "platt_adopted30": {
+    "a": 0.9233960181246561,
+    "b": -0.013246566006878454
+  },
+  "monotone_adopted30": {
+    "PhotoAmt": 1,
+    "has_no_photo": -1,
+    "is_vaccinated_yes": 1,
+    "is_dewormed_yes": 1
+  },
+  "integrity_rules": {
+    "max_fee_normal": 500,
+    "min_desc_words": 5
+  }
+}

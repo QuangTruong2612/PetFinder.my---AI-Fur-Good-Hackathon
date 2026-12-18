@@ -1,0 +1,19 @@
+# Datasets & local virtual environments
+data/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Next.js / Web build artifacts
+web/node_modules/
+web/.next/
+web/out/
+web/.env*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+report/
